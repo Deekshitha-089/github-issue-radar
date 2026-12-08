@@ -249,5 +249,9 @@
     "openvinotoolkit/openvino#40824",
     "openvinotoolkit/openvino#40826",
     "openvinotoolkit/openvino#40836",
-    "openvinotoolkit/openvino#40837"
+    "openvinotoolkit/openvino#40837",
+    "openvinotoolkit/openvino#40843",
+    "openvinotoolkit/openvino#40862",
+    "openvinotoolkit/openvino#40866",
+    "openvinotoolkit/openvino#40869"
 ]
